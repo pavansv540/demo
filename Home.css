@@ -1,0 +1,78 @@
+/* Golbal resetting */
+*{
+  padding: 0;
+  margin: 0;
+  scroll-behavior: smooth;
+  box-sizing: border-box;
+  font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;  
+}
+
+
+/* Nav bar section */
+nav{
+    height: 75px;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    background-image: linear-gradient(to right ,black,white,black);
+    border-radius: 2px;
+    position:sticky;
+    top: 0;
+}
+nav img{
+   height: 78px;
+   width: 150px;
+   mix-blend-mode: multiply;
+}
+nav a{
+    text-decoration: none;
+    
+}
+a:hover{
+    color: red;
+    border-bottom: 2px solid red;
+}
+/* Video Section */
+
+.videosection{
+    height: 850px;
+}
+video{
+    min-width: 100%;
+    height: 100%;
+}
+/* photo Section */
+#photosection{
+    background-color:gray;
+    height: 800px;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+#photo{
+    border-radius: 20px;
+    height: 600px;
+    width: 550px;
+    box-shadow: inset;
+    text-align: center;
+}
+#photo img{
+    width: 600px;
+    height: 600px;
+    border-radius: 5px;
+}
+#photo:hover{
+    height: 600px;
+    width: 600px;
+}
+/* footer section */
+footer{
+    background-color: rgb(3, 3, 39);
+    height: 100px;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+footer img{
+    height: 100%;
+}

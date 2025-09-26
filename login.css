@@ -1,0 +1,39 @@
+h1{
+    font-family: 'Courier New', Courier, monospace;
+}
+body{
+    padding: 5px;
+    margin-top: 200px;
+    margin-right: 500px;
+    margin-left: 550px;
+    border-radius: 10px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: bolder;
+    background-image: url(https://imgs.search.brave.com/Ms4oQA3jw6m2CVt30DCgobF-wGmHG1zci4FjN2AcNUg/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9tZWRp/YS5pc3RvY2twaG90/by5jb20vaWQvMTMx/MzMwMDcyMC9waG90/by9hYnN0cmFjdC1i/bHVyLXNvZnQtZm9j/dXMtYmx1ZS1jb2xv/ci1pbnRlcmlvci1v/Zi1tb2Rlcm4tY2xl/YW5pbmctd29ya3Bs/YWNlLWJhY2tncm91/bmQtd2l0aC53ZWJw/P2E9MSZiPTEmcz02/MTJ4NjEyJnc9MCZr/PTIwJmM9ckhRMW95/WVJmdE1fTGJFQlRT/UzZ3UUc4Zks2S3RM/aE01THU2NDllZHR5/QT0);
+    background-size:cover;
+    background-repeat: no-repeat;
+}
+fieldset{
+    border-radius: 10px;
+    background-color: aliceblue;
+    box-shadow: 0px 0px 20px aqua;
+}
+input{
+    border-radius: 10px;
+    background-color: whitesmoke;
+    border: 2px solid black;
+    
+}
+
+label{
+    color: black;
+}
+a{
+    color: rgb(102, 67, 233);
+}
+button{
+    background-color: blue;
+    width: 100px;
+    height: 25px;
+    border-radius: 12px;   
+}
